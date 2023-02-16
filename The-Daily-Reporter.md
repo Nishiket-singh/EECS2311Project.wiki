@@ -14,9 +14,7 @@ Welcome to our 2311 Project called "The Daily Reporter". In this project we will
 
 5- News Api <br>
 
-6- Testing <br>
-
-7- GUI with JavaFx <br>
+6- GUI with JavaFx <br>
 
 ## Testing
 The process of evaluating and verifying that the software application will be functioning, testing of the API functionality and making sure all used cases are working for our defined classes was the final task . 
