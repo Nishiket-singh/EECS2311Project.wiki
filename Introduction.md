@@ -1,0 +1,1 @@
+Welcome to our 2311 Project called "The Daily Reporter". In this project we will be make a desktop app with an executable file to serve the purpose of multiple applications in one. It will include latest weather updates and keep user informed on current affairs around the world, along with other features.  
