@@ -1,5 +1,5 @@
 # Components Used: 
-1- Person Class 
+1- Person Class\n 
 2- Category Class 
 3- Rating Class 
 4- Comment Class 
