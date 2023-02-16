@@ -1,10 +1,14 @@
-# Components Used: 
+## Components Used: 
 1- Person Class <br>
 
 2- Category Class <br>
 
-3- Rating Class 
-4- Comment Class 
-5- News Api 
-6- Testing 
-7- GUI with JavaFx
+3- Rating Class <br>
+
+4- Comment Class <br>
+
+5- News Api <br>
+
+6- Testing <br>
+
+7- GUI with JavaFx <br>
