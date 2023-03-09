@@ -36,3 +36,5 @@ The process of evaluating and verifying that the software application will be fu
 
 ## MySQL 
 MySQL is a database management system used to implement tables to gather user data. It is a simple collection of data represented in tables which stores personal information and login information of the user. It allows new users to be added into the table and store the information for future logins. 
+
+## GUI 
