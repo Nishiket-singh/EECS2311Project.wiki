@@ -16,7 +16,7 @@ This package contains the GUI classes used for the visual elements.
 This package contains the class to construct the tables and gather user information.
 
 4- User <br>
-This package conatins the classes to create a person object. 
+This package contains the classes to create a person object. 
 
 5- Testing <br>
 
@@ -38,3 +38,4 @@ The process of evaluating and verifying that the software application will be fu
 MySQL is a database management system used to implement tables to gather user data. It is a simple collection of data represented in tables which stores personal information and login information of the user. It allows new users to be added into the table and store the information for future logins. 
 
 ## GUI 
+For GUI, 
