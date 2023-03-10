@@ -1,4 +1,4 @@
-Welcome to the EECS2311Project wiki!
+Welcome to the EECS2311Project!
 
 
 # Introduction
