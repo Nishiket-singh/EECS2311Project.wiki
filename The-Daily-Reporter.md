@@ -6,7 +6,7 @@ Welcome to our 2311 Project called "The Daily Reporter". In this project we will
 
 Keeping in mind that not every user will have the same preference for the articles they read, it provides a space for news to be divided up into categories in which filters can be applied to search for specific genres of information.There is a calendar feature as a helpful tool for keeping track of articles being uploaded.
 
-Just to give an idea of how our application looks like we have shown you two of our features below.<br>
+### Just to give an idea of how our application looks like we have shown you two of our features below.<br>
 This is how our Registration form looks like: 
 ![image](https://user-images.githubusercontent.com/90631696/230743398-dedbb179-3fdd-46c6-92a0-ccb15df033af.png)<br>
 
