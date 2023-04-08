@@ -18,8 +18,8 @@ Keeping in mind that not every user will have the same preference for the articl
 9- Having accessibility features for viewing the news. <br>
 
 ## Packages Used: 
-1- API <br>
-This package contains the required API for the project.
+1- Creating dataset  <br>
+Adding data which is displayed as news
 
 2- PackageGUI <br>
 This package contains the GUI classes used for the visual elements.
@@ -34,7 +34,7 @@ This package contains the classes to create a person object.
 
 ## Components Used: 
 
-1- News API <br>
+1- DataSet <br>
 
 2- GUI with JavaFx and swing <br>
 
