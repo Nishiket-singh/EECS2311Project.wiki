@@ -58,3 +58,5 @@ All the GUI pages in our project have been optimized for individuals with access
 
 ## Testing
 The process of evaluating and verifying that the software application will be functioning, testing of the API functionality and making sure all used cases are working for our defined classes was the final task.
+
+We created test cases to ensure that the data is displayed correctly, information is displayed according to each category. We conducted manual tests for connecting SQL and GUI.
