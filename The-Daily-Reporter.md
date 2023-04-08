@@ -4,6 +4,7 @@ Welcome to the EECS2311Project!
 # Introduction
 Welcome to our 2311 Project called "The Daily Reporter". In this project we will be make a desktop app with an executable file to serve the purpose of multiple applications in one. It will include latest weather updates and keep user informed on current affairs around the world, along with other features.  
 
+Keeping in mind that not every user will have the same preference for the articles they read, it provides a space for news to be divided up into categories in which filters can be applied to search for specific genres of information.
 
 ## Packages Used: 
 1- API <br>
