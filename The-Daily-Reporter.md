@@ -6,7 +6,7 @@ Welcome to our 2311 Project called "The Daily Reporter". In this project we will
 
 Keeping in mind that not every user will have the same preference for the articles they read, it provides a space for news to be divided up into categories in which filters can be applied to search for specific genres of information.
 
-##Features Implemented 
+## Features Implemented 
 1- Viewing the News <br>
 2- Viewing the News on selected categories <br>
 3- Displaying a calendar <br>
