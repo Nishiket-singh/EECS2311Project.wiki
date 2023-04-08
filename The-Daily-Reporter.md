@@ -6,6 +6,17 @@ Welcome to our 2311 Project called "The Daily Reporter". In this project we will
 
 Keeping in mind that not every user will have the same preference for the articles they read, it provides a space for news to be divided up into categories in which filters can be applied to search for specific genres of information.
 
+##Features Implemented 
+1- Viewing the News <br>
+2- Viewing the News on selected categories <br>
+3- Displaying a calendar <br>
+4- Preference between Dark and light mode <br>
+5- Displaying the Current time <br> 
+6- Users are able to like/dislike articles <br> 
+7- Creating an account for a more personalized experience <br> 
+8- Having a friendly user interface <br>
+9- Having accessibility features for viewing the news. <br>
+
 ## Packages Used: 
 1- API <br>
 This package contains the required API for the project.
